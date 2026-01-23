@@ -3,6 +3,6 @@ package com.sap.dotandkey.harisk;
 public class Processor1{
 
     public void process(){
-        System.out.println("Hii from Processor1");
+        System.out.println("Processor 1 is processing...");
     }
 }
