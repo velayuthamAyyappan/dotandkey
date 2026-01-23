@@ -4,4 +4,11 @@ public class Processer2 {
     public void processer(){
         System.out.println(" Print Processer :::::::: ");
     }
+
+
+    public void process2()
+    {
+        System.out.println("hi there");
+        System.out.println("suresh changes");
+    }
 }
